@@ -13,8 +13,8 @@ public class AdactinHotelAppEndToEndTest extends BaseClass {
   @Test(priority=0)
   public void login() {
 	  LoginPage l=new LoginPage(driver);
-	  l.enter_username("prabamahi");
-	  l.enter_passwor("praba123");
+	  l.enter_username("Vandanagowda");
+	  l.enter_passwor("vandanadv");
 	  l.login();
   }
   @Test(priority=1)
@@ -53,8 +53,8 @@ public class AdactinHotelAppEndToEndTest extends BaseClass {
   public void book_hotel()
   {
 	BookHotelPage bh=new BookHotelPage(driver);
-	bh.enter_first_name("praba");
-	bh.enter_last_name("K");
+	bh.enter_first_name("Vandana");
+	bh.enter_last_name("DV");
 	bh.enter_address("Bangalore");
 	bh.enter_credit_card_no("1343343213433432");
 	bh.select_card_type("VISA");
@@ -65,3 +65,4 @@ public class AdactinHotelAppEndToEndTest extends BaseClass {
 	bh.logout();
   }
 }
+
